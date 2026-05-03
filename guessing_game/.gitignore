@@ -1,0 +1,19 @@
+# Rust — build output (covers guessing_game/target/, rustc fingerprints, flycheck, etc.)
+debug/
+target/
+
+# Rust — tooling noise
+**/*.rs.bk
+*.pdb
+
+# macOS
+.DS_Store
+
+# Secrets / local env (add when you use them)
+.env
+.env.*
+!.env.example
+
+# IDE (remove these lines if you want to share team settings)
+.idea/
+.vscode/
